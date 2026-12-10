@@ -4,7 +4,7 @@ I build backends that put LLMs in front of real users, and I measure them before
 
 **Now**
 - **TenderTap** — matches Kazakhstan public tenders to what a supplier can actually deliver: structured extraction, e5 + pgvector, an LLM judge, self-hosted Qwen 27B on SGLang. Hand-labelled benchmark of 3,000 tenders. (private)
-- **State candidate-assessment platform** — one of three backend devs; ~1,950 of ~5,400 commits; Go WebSocket gateway on Redis Streams. (private)
+- **State candidate-assessment platform** — one of three backend devs; I own the interview stage, the master's/PhD ranking engine, 1C and state-registry integrations, and wrote the Go WebSocket gateway on Redis Streams. (private)
 
 **Here on GitHub**
 - [jobwatch](https://github.com/mrqwer/jobwatch) — my own job radar: LLM triage across many free model slots, failover on 429, recheck with a stronger model.
