@@ -1,10 +1,12 @@
-### Yerkebulan Akbay — Python backend / LLM engineer, Astana (UTC+5)
+### Yerkebulan Akbay — AI / LLM & backend engineer, Astana (UTC+5)
 
-I build backends that put LLMs in front of real users, and I measure them before I trust them.
+3+ years in AI, ML and backend (Python, Go). I build backends that put LLMs in front of real users, and I measure them before I trust them.
 
 **Now**
 - **TenderTap** — used by about 10 companies; matches Kazakhstan public tenders to what a supplier can actually deliver: structured extraction, e5 + pgvector, an LLM judge, self-hosted Qwen 27B on SGLang. Hand-labelled benchmark of 3,000 tenders. (private)
 - **State candidate-assessment platform** — one of three backend devs; I own the interview stage, the master's/PhD ranking engine, 1C and state-registry integrations, and wrote the Go WebSocket gateway on Redis Streams. (private)
+- **Barma** — the whole backend of a construction marketplace; under k6 load cut database time per run from 2,410 s to 81 s. (private)
+- **Dashcam violations** — Kazakhstan licence-plate OCR fine-tuned from 18% to 53% exact matches on a frozen test set. (private for now: the data has real plates)
 
 **Here on GitHub**
 - [jobwatch](https://github.com/mrqwer/jobwatch) — my own job radar: LLM triage across many free model slots, failover on 429, recheck with a stronger model.
